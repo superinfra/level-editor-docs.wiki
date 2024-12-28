@@ -1,1 +1,1 @@
-Welcome to the level-editor-docs wiki!
+You're probably looking for [this page](/).
